@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="❤️ Heart Attack First Aid"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. Call emergency services immediately&#10;&#10;2. Help person sit comfortably&#10;&#10;3. Loosen tight clothing&#10;&#10;4. Keep person calm&#10;&#10;5. If trained, begin CPR if unconscious"
+            android:textSize="20sp"
+            android:lineSpacingExtra="10dp"
+            android:paddingTop="20dp"/>
+        <Button
+            android:id="@+id/speakBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🔊 Read Instructions"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
